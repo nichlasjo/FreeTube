@@ -52,7 +52,7 @@ async function createInnertube({ withPlayer = false, location = undefined, safet
     enable_session_cache: false,
     retrieve_innertube_config: !generateSessionLocally,
     user_agent: navigator.userAgent,
-
+    player_id: '0004de42',
     retrieve_player: !!withPlayer,
     location: location,
     enable_safety_mode: !!safetyMode,
